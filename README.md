@@ -14,7 +14,7 @@
 
 ## 安装
 
-要求 **DSH Desktop `^0.3.0-rc.4`**（见 `engines.dsh`）。仅桌面版可用：依赖 Electron `<webview>`，Web 版右侧浏览器是跨域 iframe，无法注入。
+要求 **DSH Desktop `^0.4.0-rc.1`**（见 `engines.dsh`）。仅桌面版可用：依赖 Electron `<webview>`，Web 版右侧浏览器是跨域 iframe，无法注入。
 
 从 npm 安装：
 
@@ -84,7 +84,7 @@ dsh plugin add D:\path\to\app
 
 ## 兼容性
 
-- `engines.dsh: ^0.3.0-rc.4`（当前开发与验证环境为 DSH 0.3.0-rc.4）。
+- `engines.dsh: ^0.4.0-rc.1`（当前开发与验证环境为 DSH 0.4.0-rc.1）。
 - 依赖 DSH 的内部插槽 / API（如 `conversation.input.dock`、`conversation.createDrafts` / `addAttachments`、输入框动作）与 Electron `<webview>`；DSH 升级后可能需要适配。
 
 ## 开发

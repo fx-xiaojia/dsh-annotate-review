@@ -8,7 +8,7 @@ window.__ModuleLoader__.load({
     const MAX_ANNOTATIONS = 40
     const MAX_SHOTS = 6
     const SHOT_EDGE = 900
-    const PLUGIN_VERSION = "0.3.1"
+    const PLUGIN_VERSION = "0.3.2"
     const SHOT_MARGIN = 40
 
     function norm(url) {

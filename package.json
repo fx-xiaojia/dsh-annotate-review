@@ -1,6 +1,6 @@
 {
   "name": "dsh-annotate-review",
-  "version": "0.3.1",
+  "version": "0.3.2",
   "type": "module",
   "description": "Annotate web pages inside DeepSeek Harness Desktop's built-in browser: pick elements or drag regions, add comments, then insert a structured review batch into the composer.",
   "license": "MIT",

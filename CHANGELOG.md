@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.3.2
+
+- README 的 DSH 最低要求与 `engines.dsh` 对齐为 `^0.4.0-rc.1`。
+
 ## 0.3.1 — 适配 DSH 0.4.0-rc.1
 
 - `engines.dsh` 从 `^0.3.0-rc.4` 放开到 `^0.4.0-rc.1`（仅版本声明过期；插件用到的 slot、`conversation.createDrafts` 与内置浏览器工具栏 DOM 在 0.4.0 未变）。
