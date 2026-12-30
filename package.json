@@ -4,6 +4,14 @@
   "type": "module",
   "description": "Annotate web pages inside DeepSeek Harness Desktop's built-in browser: pick elements or drag regions, add comments, then insert a structured review batch into the composer.",
   "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/fx-xiaojia/dsh-annotate-review.git"
+  },
+  "homepage": "https://github.com/fx-xiaojia/dsh-annotate-review#readme",
+  "bugs": {
+    "url": "https://github.com/fx-xiaojia/dsh-annotate-review/issues"
+  },
   "keywords": [
     "dsh",
     "dsh-plugin",
