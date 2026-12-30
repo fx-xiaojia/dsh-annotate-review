@@ -1,0 +1,53 @@
+{
+  "name": "dsh-annotate-review",
+  "version": "0.3.1",
+  "type": "module",
+  "description": "Annotate web pages inside DeepSeek Harness Desktop's built-in browser: pick elements or drag regions, add comments, then insert a structured review batch into the composer.",
+  "license": "MIT",
+  "keywords": [
+    "dsh",
+    "dsh-plugin",
+    "deepseek-harness",
+    "annotation",
+    "web-annotation",
+    "built-in-browser",
+    "webview"
+  ],
+  "engines": {
+    "dsh": "^0.4.0-rc.1"
+  },
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": [
+    "index.js",
+    "client.js",
+    "src/client.js",
+    "scripts/build-client.mjs",
+    "scripts/check.mjs",
+    "cordis.patch.yml",
+    "web/overlay.js",
+    "locale/*.json",
+    "docs",
+    "icon.svg",
+    "README.md",
+    "CHANGELOG.md",
+    "LICENSE"
+  ],
+  "dsh": {
+    "bundle": { "patch": "./cordis.patch.yml" },
+    "client": {
+      "platform": "web",
+      "immediately": true,
+      "inject": ["@deepseek-ai/dsh-client-ui-conversation"]
+    }
+  },
+  "scripts": {
+    "build": "node scripts/build-client.mjs",
+    "check": "node scripts/check.mjs",
+    "prepack": "node scripts/build-client.mjs && node scripts/check.mjs"
+  }
+}
